@@ -34,9 +34,12 @@ For Ubuntu, you also need the `libxml2-utils` package.
 3. Compile and replace the default theme file with the following commands:
 
   ```bash
-  GTK_THEME=$(gsettings get org.gnome.desktop.interface gtk-theme | sed "s/'//g")
-  cd /usr/share/themes/${GTK_THEME}/gnome-shell
-  sudo glib-compile-resources --target=/usr/share/gnome-shell/gnome-shell-theme.gresource gnome-shell-theme.gresource.xml
+
+GTK_THEME=$(gsettings get org.gnome.desktop.interface gtk-theme | sed "s/'//g")
+
+cd /usr/share/themes/${GTK_THEME}/gnome-shell
+
+sudo glib-compile-resources --target=/usr/share/gnome-shell/gnome-shell-theme.gresource gnome-shell-theme.gresource.xml
   ```
 
   ###### For Ubuntu 17.10 or later, you also need the following command:
